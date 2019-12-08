@@ -19,7 +19,7 @@ Copy all the files from this repository (unzip/extract) and replace the files in
 
 # IMPORTANT
 
-6. If you do NOT plan to use a gamepad, you need to install and enable xboxdrv. See #9 (closed)
+6. If you do NOT plan to use a gamepad, you need to install and enable xboxdrv.
 ```bash
 wget https://aur.archlinux.org/cgit/aur.git/snapshot/xboxdrv.tar.gz
 tar -xvzf xboxdrv.tar.gz
