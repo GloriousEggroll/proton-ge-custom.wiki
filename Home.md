@@ -8,6 +8,7 @@ To install:
 7. At the bottom of the General tab, Check "Force the use of a specific Steam Play compatibility tool".
 8. Then select `Proton-4.XX-GE-X` from the drop down and click close.
 
-Instructions for Arch can be found here: [Arch-Install-Instructions](https://github.com/GloriousEggroll/proton-ge-custom/wiki/Arch-Install-Instructions)
+## Warframe Instructions
+Instructions for Arch can be found here: [Arch Warframe Instructions](https://github.com/GloriousEggroll/proton-ge-custom/wiki/Arch-Install-Instructions)
 
-Instructions for Ubuntu can be found here: [Ubuntu-Install-instructions](https://github.com/GloriousEggroll/proton-ge-custom/wiki/Ubuntu-Install-instructions)
+Instructions for Ubuntu can be found here: [Ubuntu Warframe instructions](https://github.com/GloriousEggroll/proton-ge-custom/wiki/Ubuntu-Install-instructions)
