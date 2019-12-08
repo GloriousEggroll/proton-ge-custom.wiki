@@ -9,6 +9,6 @@ To install:
 8. Then select `Proton-4.XX-GE-X` from the drop down and click close.
 
 ## Warframe Instructions
-Instructions for Arch can be found here: [Arch Warframe Instructions](https://github.com/GloriousEggroll/proton-ge-custom/wiki/Arch-Install-Instructions)
+Instructions for Arch can be found here: [Arch Warframe Instructions](https://github.com/GloriousEggroll/proton-ge-custom/wiki/Arch-Warframe-Instructions)
 
-Instructions for Ubuntu can be found here: [Ubuntu Warframe instructions](https://github.com/GloriousEggroll/proton-ge-custom/wiki/Ubuntu-Install-instructions)
+Instructions for Ubuntu can be found here: [Ubuntu Warframe instructions](https://github.com/GloriousEggroll/proton-ge-custom/wiki/Ubuntu-Warframe-instructions)
