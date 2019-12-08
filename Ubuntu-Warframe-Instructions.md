@@ -19,7 +19,7 @@ sudo apt install xz-utils curl tar gzip xterm wine64-tools
 Browse the steam files, open the Tools folder and make a backup of the file Launcher.exe.
 Copy all the files from this repository (unzip/extract) and replace the files in the Tools folder.
 
-7. If you do NOT plan to use a gamepad, you need to install and enable xboxdrv. See #9 (closed)
+7. If you do NOT plan to use a gamepad, you need to install and enable xboxdrv.
 
 
 Instructions for installing xboxdrv as a service:
