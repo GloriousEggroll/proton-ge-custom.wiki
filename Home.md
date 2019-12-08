@@ -9,6 +9,8 @@ To install:
 8. Then select `Proton-4.XX-GE-X` from the drop down and click close.
 
 ## Warframe Instructions
-Instructions for Arch can be found here: [Arch Warframe Instructions](https://github.com/GloriousEggroll/proton-ge-custom/wiki/Arch-Warframe-Instructions)
+1. Instructions for Arch can be found [here](https://github.com/GloriousEggroll/proton-ge-custom/wiki/Arch-Warframe-Instructions) and instructions for Ubuntu can be found [here](https://github.com/GloriousEggroll/proton-ge-custom/wiki/Ubuntu-Warframe-Instructions).
 
-Instructions for Ubuntu can be found here: [Ubuntu Warframe Instructions](https://github.com/GloriousEggroll/proton-ge-custom/wiki/Ubuntu-Warframe-Instructions)
+2. Set vsync on/off in game, not auto.
+
+3. Turn off bulk downloads in the launcher otherwise large updates will fail. This will remove the progress bar and the launcher will simply say "Checking for Content" until it completes.
