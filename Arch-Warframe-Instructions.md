@@ -1,5 +1,5 @@
-This pages describes how to run Warframe with Proton under Arch Linux
-Please be sure you are downloading the STEAMPLAY-PROTON branch, not the master branch. You can find it here:
+This pages describes how to run Warframe with Proton under Arch Linux using Proton-GE:
+You can find the download here:
 https://github.com/GloriousEggroll/proton-ge-custom/releases
 
 
