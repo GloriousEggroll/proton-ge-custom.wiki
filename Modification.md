@@ -1,3 +1,39 @@
+# Enabling NTSync
+
+For NTSync to work, your kernel must be version 6.14 or newer and built with `CONFIG_NTSYNC=y` -OR- `CONFIG_NTSYNC=m`.
+If using `CONFIG_NTSYNC=m`, a module loading configuration is required followed by a reboot:
+
+/etc/modules-load.d/ntsync.conf
+```
+ntsync
+```
+You can also manually enable the module without reboot, just keep in mind the above configuration is needed for it to persist reboot:
+```
+sudo modprobe ntsync
+```
+After this, a device `/dev/ntsync` should now exist on your system.
+
+Once NTSYNC is enabled on the system, if you launch a game with GE-Proton10-10 or newer using PROTON_LOG=1, steam will generate a log for the game in your home folder `steam-XXXXXX.log`. Inside that log you should see `wineserver: NTSync up and running!`
+
+# Enabling Wine-Wayland
+New option for using Wine-Wayland:
+
+```PROTON_ENABLE_WAYLAND=1```
+
+# Enabling Wine-Wayland HDR
+New option for using HDR with Wine-Wayland:
+
+```PROTON_ENABLE_HDR=1```
+
+It goes without saying, but just in case people don't know -- You need Wine-Wayland to use HDR, therefore you need both options for HDR:
+
+```PROTON_ENABLE_WAYLAND=1 PROTON_ENABLE_HDR=1 %command%```
+
+If you want to use Wine-Wayland without HDR, you do NOT need this option:
+
+```PROTON_ENABLE_HDR=1```
+
+
 # Environment variable options:
 
 | Compat config string  | Environment Variable           | Description  |
