@@ -15,6 +15,35 @@ After this, a device `/dev/ntsync` should now exist on your system.
 
 Once NTSYNC is enabled on the system, if you launch a game with GE-Proton10-10 or newer using PROTON_LOG=1, steam will generate a log for the game in your home folder `steam-XXXXXX.log`. Inside that log you should see `wineserver: NTSync up and running!`
 
+# Enabling AMD FidelityFX (FSR)
+
+To enable FSR:
+```
+WINE_FULLSCREEN_FSR=1 WINE_FULLSCREEN_FSR_MODE=quality %command%
+```
+|Modes available           | FSR option                            | Scaling |
+| :-------------------- | :--------------------------------------- | :------ |
+| Ultra Quality         | <tt>WINE_FULLSCREEN_FSR_MODE=ultra       | 1.3x
+| Quality               | <tt>WINE_FULLSCREEN_FSR_MODE=quality     | 1.5x 
+| Balanced              | <tt>WINE_FULLSCREEN_FSR_MODE=balanced    | 1.7x
+| Performance           | <tt>WINE_FULLSCREEN_FSR_MODE=performance | 2x
+
+You can still alternatively use a custom mode as well:
+```
+WINE_FULLSCREEN_FSR=1 WINE_FULLSCREEN_FSR_CUSTOM_MODE=3938x1108 %command%
+```
+You must set the in-game resolution to either the resolution added or the custom mode you provide, and set fullscreen mode.
+The game will then up-scale that resolution to your screen's real size.
+
+### To use FSR4:
+Set the environment variable:
+```
+PROTON_FSR4_UPGRADE=1
+```
+A RDNA4 card is recommended and should work out of the box using mesa 25.2 or higher
+
+RDNA3 cards should also work with FSR4 but may have issues such as graphical glitches and RDNA2 and RDNA1 should NOT use FSR4 as the performance will be pretty bad.
+
 # Enabling Wine-Wayland
 New option for using Wine-Wayland:
 
@@ -34,7 +63,7 @@ If you want to use Wine-Wayland without HDR, you do NOT need this option:
 ```PROTON_ENABLE_HDR=1```
 
 
-# Environment variable options:
+# Environment variable options
 
 | Compat config string  | Environment Variable           | Description  |
 | :-------------------- | :----------------------------- | :----------- |
